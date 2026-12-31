@@ -1,11 +1,11 @@
 # Bé Vui Học - Educational Game for Kids
 
 <p style="display: flex; flex-wrap: wrap; gap: 4px">
-  <img alt="react" src="https://img.shields.io/github/package-json/dependency-version/pin705/be_vui_hoc/react" />
-  <img alt="zmp-ui" src="https://img.shields.io/github/package-json/dependency-version/pin705/be_vui_hoc/zmp-ui" />
-  <img alt="zmp-sdk" src="https://img.shields.io/github/package-json/dependency-version/pin705/be_vui_hoc/zmp-sdk" />
-  <img alt="recoil" src="https://img.shields.io/github/package-json/dependency-version/pin705/be_vui_hoc/recoil" />
-  <img alt="tailwindcss" src="https://img.shields.io/github/package-json/dependency-version/pin705/be_vui_hoc/dev/tailwindcss" />
+  <img alt="react" src="https://img.shields.io/github/package-json/dependency-version/pin705/be-vui-hoc/react" />
+  <img alt="zmp-ui" src="https://img.shields.io/github/package-json/dependency-version/pin705/be-vui-hoc/zmp-ui" />
+  <img alt="zmp-sdk" src="https://img.shields.io/github/package-json/dependency-version/pin705/be-vui-hoc/zmp-sdk" />
+  <img alt="recoil" src="https://img.shields.io/github/package-json/dependency-version/pin705/be-vui-hoc/recoil" />
+  <img alt="tailwindcss" src="https://img.shields.io/github/package-json/dependency-version/pin705/be-vui-hoc/dev/tailwindcss" />
 </p>
 
 Ứng dụng trò chơi giáo dục tương tác trên Zalo Mini App, giúp trẻ em 4-7 tuổi học hỏi và phát triển các kỹ năng cơ bản.
